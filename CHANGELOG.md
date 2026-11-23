@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.4 (2026-11-23)
+
+- `design-hub` sorts design work into three layers, worked from the inside out: core (make it fun), systems (make it last), and content (make it memorable). Each layer names its members, and work on systems, content, or polish first asks whether the core is fun, with playtest evidence.
+
 ## 0.18.3 (2026-11-19)
 
 - New: `publisher-pitch-package` finds investors through `references/investor-sources.md`, starting with Immutable's Gaming Investor Database (1,057 records, filtered by stage, region, cheque size, and focus). It links to the list and never copies it, and turns it into a target list of 15 to 20 funds in the outreach tracker.
