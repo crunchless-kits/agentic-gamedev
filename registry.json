@@ -1,6 +1,6 @@
 {
   "name": "crunchless",
-  "version": "0.18.4",
+  "version": "0.19.0",
   "counts": {
     "agents": 3,
     "skills": 22,
@@ -33,7 +33,7 @@
     },
     {
       "name": "cl-design",
-      "description": "Free edition of cl-design: competitor-snapshot, core-loop-design, game-brainstorm, game-naming, mechanic-critique, and /cl-brainstorm. Builder and Studio add 20 more members."
+      "description": "Free edition of cl-design: competitor-snapshot, core-loop-design, game-brainstorm, game-naming, mechanic-critique, and /cl-brainstorm. Builder and Studio add 21 more members."
     },
     {
       "name": "cl-gameplay",

@@ -44,7 +44,7 @@ Swap `codex` for `copilot`, `cursor`, or `antigravity`. In both install commands
 
 ## Start Here: Eight Commands
 
-The kit has 342 skills, agents, and commands, and most days need these eight commands you type. All come with `cl-core` except the brainstorm, which comes with `cl-design`. Each one ends by naming the next command to run. In Codex, type `$cl-audit` for `/cl-core:cl-audit`, and the same for the others.
+The kit has 348 skills, agents, and commands, and most days need these eight commands you type. All come with `cl-core` except the brainstorm, which comes with `cl-design`. Each one ends by naming the next command to run. In Codex, type `$cl-audit` for `/cl-core:cl-audit`, and the same for the others.
 
 | When | Command | What it does |
 | --- | --- | --- |

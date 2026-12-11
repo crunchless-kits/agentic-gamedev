@@ -90,6 +90,7 @@ Engine-specific extras:
 | Plan a quest, mission, side quest, or live event, or turn a story idea into playable content | skill `quest-design` (Builder) | medium |
 | Balance, loop, difficulty, economy | skills `balance-experiment` (Builder), `core-loop-design`, `difficulty-curve` (Builder), `economy-balance` (Builder) | high |
 | Playtest results | skill `playtest-synthesis` (Builder) | tagging low, synthesis high |
+| Store reviews and community threads into themes, player groups, and their words | skill `review-mining` (Studio) | tagging low, synthesis high |
 | Feedback and juice | skill `game-juice` (Builder) | builder medium |
 | UI rules by audience age, platform numbers | skill `game-ui-standards` (Builder) | high |
 | Interface design and review | agent `game-ui-ux-designer` (Builder), skill `ui-ux-audit` (Builder) | opus, medium |
@@ -115,10 +116,12 @@ Engine-specific extras:
 | Find post ideas in commits, notes, and media | `/cl-market` (Studio) (skill `post-ideas` (Studio)) | scout low, ranking high |
 | Platform-native drafts, devlogs, press kit | skills `post-writer` (Studio), `devlog` (Studio), `press-kit` (Studio) | copy high, `slop-check` and `text-audit` (Studio) before showing |
 | Creators, keys, and outreach emails | skill `creator-outreach` (Studio) | scout low, drafts high |
+| Paid creator terms, tracking codes, video review, usage rights, cost per creator | skill `creator-deals` (Studio) | drafts high, results analyst sonnet |
 | Wishlists, festivals, announce, demo, and launch beats | skill `launch-campaign` (Studio) | high |
 | Discord setup, feedback channels, review replies | skill `community-management` (Studio) | medium |
 | Wishlists, follows, CTR, and conversion | skill `marketing-metrics` (Studio), then `metrics-log` (Studio), `insights-review` (Studio) | analyst sonnet |
 | Store pages, capsules, trailers, ad creatives | skills `store-listing` (Studio), `store-capsules` (Studio), `trailer-plan` (Studio), `ua-creatives` (Studio) | copy high, specs low |
+| Icon, screenshot, and store page A/B tests, custom store pages | skill `store-experiments` (Studio) | design high |
 | Web presence and structured data | skills `web-presence-audit` (Studio), `structured-data` (Studio) | scout low, copy high |
 
 ## Platforms (cl-platforms, hub `platforms-hub` (Builder))
@@ -156,6 +159,9 @@ Engine-specific extras:
 | Log how the game does on each platform | skill `metrics-log` (Studio) | scout low, user supplies numbers |
 | Why it succeeds or fails, and what to change | skill `insights-review` (Studio), agent `analytics-analyst` (Studio) | sonnet; decisions high |
 | Flags, rollouts, experiments | skill `remote-config-experiments` (Studio) | design high, plumbing medium |
+| Soft launch markets and go, fix, and stop lines | skill `soft-launch-gate` (Studio) | high |
+| Retention by cohort, first-session drop-off, churn signals, revenue per install, payback | skill `cohort-review` (Studio) | analyst sonnet; decisions high |
+| Events, sales, seasons, update days, pushes, comeback plans | skill `liveops-calendar` (Studio) | high; drafts medium |
 
 ## Multiplayer (cl-multiplayer, hub `multiplayer-hub` (Builder))
 

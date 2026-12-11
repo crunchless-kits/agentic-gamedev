@@ -696,7 +696,7 @@
       "type": "skill",
       "plugin": "cl-design",
       "tier": "builder",
-      "description": "Game design: blueprints, GDDs, balance, difficulty, economy, juice, UI standards and audits, playtest synthesis, design audits, competitor research, and business models. Use when designing, specifying, balancing, or reviewing a game, a system, or its interface."
+      "description": "Game design: blueprints, GDDs, balance, difficulty, economy, juice, UI standards and audits, playtest synthesis, review mining, design audits, competitor research, and business models. Use when designing, specifying, balancing, or reviewing a game, a system, or its interface."
     },
     {
       "name": "design-pillars",
@@ -753,6 +753,13 @@
       "plugin": "cl-design",
       "tier": "builder",
       "description": "Design a quest or mission by choosing its quest type and gameplay type first, then deriving enemies, items, locations, and characters, then the story and dialogue. Use when planning quests, missions, side content, or live events."
+    },
+    {
+      "name": "review-mining",
+      "type": "skill",
+      "plugin": "cl-design",
+      "tier": "studio",
+      "description": "Sort store reviews, support mail, and community threads into counted themes and player groups in their own words, then into fixes, store copy, and ad angles. Use with 50 or more reviews, or before a store page or ad rewrite."
     },
     {
       "name": "ui-pitfalls",
@@ -1914,7 +1921,7 @@
       "type": "skill",
       "plugin": "cl-analytics",
       "tier": "studio",
-      "description": "Game analytics and live ops: analytics plans and events, Firebase, GameAnalytics, Amplitude, Unity Analytics, attribution, metrics logs, insights reviews, remote config, and experiments. Use when measuring players, wiring analytics, or asking why a game succeeds."
+      "description": "Game analytics and live ops: event plans, Firebase, GameAnalytics, Amplitude, Unity Analytics, attribution, metrics logs, insights, cohorts, soft launch gates, live-ops calendars, remote config, and experiments. Use when measuring players, running a live game, or asking why a game succeeds."
     },
     {
       "name": "analytics-plan",
@@ -1938,11 +1945,25 @@
       "description": "Decide on a mobile measurement partner (AppsFlyer, Adjust, Singular) and wire it with ATT and SKAdNetwork. Use when paid user acquisition starts."
     },
     {
+      "name": "cohort-review",
+      "type": "skill",
+      "plugin": "cl-analytics",
+      "tier": "studio",
+      "description": "Read retention, first-session drop-off, churn signals, revenue per install, and channel payback by install cohort. Use when retention or payback is weak, or weekly while live."
+    },
+    {
       "name": "insights-review",
       "type": "skill",
       "plugin": "cl-analytics",
       "tier": "studio",
       "description": "Explain why a game is up or down from measured numbers, evidence apart from guesses, into next actions. Use after a launch or release, or when growth stalls."
+    },
+    {
+      "name": "liveops-calendar",
+      "type": "skill",
+      "plugin": "cl-analytics",
+      "tier": "studio",
+      "description": "Plan live events, sales, and seasons eight weeks ahead with prep dates, update-day beats, pushes, and comeback plans. Use for a live game, before an update, or when players run out of goals."
     },
     {
       "name": "metrics-log",
@@ -1957,6 +1978,13 @@
       "plugin": "cl-analytics",
       "tier": "studio",
       "description": "Remote config, feature flags, kill switches, staged rollouts, and A/B tests behind one interface. Use for live tuning, experiments, or turning features off."
+    },
+    {
+      "name": "soft-launch-gate",
+      "type": "skill",
+      "plugin": "cl-analytics",
+      "tier": "studio",
+      "description": "Plan a mobile soft launch with go, fix, and stop lines written before data arrives, then read each week against them. Use before a test market launch or weekly during one."
     },
     {
       "name": "multiplayer-engineer",
@@ -2127,6 +2155,13 @@
       "description": "Set a posting cadence: fixed days, frequency per platform, .cl/marketing/calendar.md. Use when starting to market a game or when posting has gone irregular."
     },
     {
+      "name": "creator-deals",
+      "type": "skill",
+      "plugin": "cl-marketing",
+      "tier": "studio",
+      "description": "Run paid creator work after outreach: terms, tracking codes, video review before posting, usage rights with end dates, and cost per result. Drafts only. Use when a creator says yes."
+    },
+    {
       "name": "creator-outreach",
       "type": "skill",
       "plugin": "cl-marketing",
@@ -2152,7 +2187,7 @@
       "type": "skill",
       "plugin": "cl-marketing",
       "tier": "studio",
-      "description": "Game marketing: post ideas and drafts, devlogs, content calendar, press kits, creator outreach, launch campaigns, community, store listings, capsules, trailers, UA creatives, web presence, and metrics. Use when promoting a game or writing its store page."
+      "description": "Game marketing: post ideas and drafts, devlogs, content calendar, press kits, creator outreach and deals, launch campaigns, community, store listings and A/B tests, capsules, trailers, UA creatives, web presence, and metrics. Use when promoting a game or writing its store page."
     },
     {
       "name": "marketing-metrics",
@@ -2188,6 +2223,13 @@
       "plugin": "cl-marketing",
       "tier": "studio",
       "description": "Plan and check capsules, key art, icons, and screenshots per store at official sizes. Use before a store page goes live, a sale, or a festival."
+    },
+    {
+      "name": "store-experiments",
+      "type": "skill",
+      "plugin": "cl-marketing",
+      "tier": "studio",
+      "description": "Test one store page element at a time (icon, screenshots, video, or description) with Google Play experiments or App Store product page tests, then apply, retest, or drop. Use when installs per page view are low."
     },
     {
       "name": "store-listing",

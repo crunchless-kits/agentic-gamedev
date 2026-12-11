@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.19.0 (2026-12-11)
+
+Live mobile growth, from a gap review against a public list of 50 mobile growth prompts. The kit already covered most of the list (content, creator outreach, UA creatives, Discord, KPIs, and reports); these six fill the rest, written in the kit's own words and wired to its existing skills.
+
+- New in cl-analytics: `soft-launch-gate` writes go, fix, and stop lines per metric before data arrives, then reads each week against them. `cohort-review` reads retention, first-session drop-off, churn signals, revenue per install, and channel payback by install cohort. `liveops-calendar` plans eight weeks of events, sales, and seasons with prep dates, update-day beats, pushes inside frequency caps, and comeback plans (`references/player-messaging.md`).
+- New in cl-marketing: `creator-deals` picks up after outreach with terms, tracking codes, video review before posting, a usage rights register with end dates, and cost per creator (`references/terms-checklist.md`). `store-experiments` runs one-element tests with Google Play store listing experiments and App Store product page optimization, with each store's limits checked on 11 December 2026 (`references/store-test-facts.md`).
+- New in cl-design: `review-mining` sorts reviews and community threads into counted themes and player groups in their own words, then into fixes, store lines, and ad angles.
+- `creator-outreach`, `store-listing`, and `insights-review` hand off to the new skills. `store-listing` step numbers fixed (two step 7s).
+
 ## 0.18.4 (2026-11-23)
 
 - `design-hub` sorts design work into three layers, worked from the inside out: core (make it fun), systems (make it last), and content (make it memorable). Each layer names its members, and work on systems, content, or polish first asks whether the core is fun, with playtest evidence.
