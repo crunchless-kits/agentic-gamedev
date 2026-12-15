@@ -29,6 +29,7 @@ Run profile: router. No subagents. Read files, don't guess.
    - `/cl-brainstorm` for a new idea.
    - `/cl-audit` for an existing project.
    - `/cl-plan` for a change that spans files or sessions.
+   - `/cl-oneshot` to build a whole scope while you're away.
    - `/cl-ship` before release.
    - `/cl-producer` for planning.
    - `/cl-market` to turn this week's work into posts.

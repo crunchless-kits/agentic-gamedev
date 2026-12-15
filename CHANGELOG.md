@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0 (2026-12-15)
+
+- New: `/cl-oneshot` and the `one-shot` skill (Builder, in cl-core). They build a whole scope in one unattended run, polish and release included, from four overnight runs: three rounds on a web tycoon prototype and one Godot demo. One message before the run gets a single yes on the scope lock, the earlier notes that still bind, the first-time beats, a look target, and the sound plan. After that the run never stops: it builds inside out (assess, comps, systems, content, first-time flow, UI, feel), gates every release in Chromium and WebKit at 390 by 844 and 360 by 640 with 0 page errors, and logs at most 8 calls for later in plain words. It releases only to the target the scope names, schedules its own resumes at each usage reset, and ends with one report: the live link, the calls, a beat strip, each look beside its target, and a listening page for new sounds. Generated sound nobody has heard ships muted.
+- The routing table, `/cl-help`, and `docs/model-routing.md` name the new command.
+- Shorter descriptions for `/cl-oneshot`, `/cl-plan`, and `/cl-suggest`, so the core plus 13 other plugins still fits the 2,000-token skill listing estimate (1,981 measured). The site's listing chart is remeasured to match.
+
 ## 0.19.0 (2026-12-11)
 
 Live mobile growth, from a gap review against a public list of 50 mobile growth prompts. The kit already covered most of the list (content, creator outreach, UA creatives, Discord, KPIs, and reports); these six fill the rest, written in the kit's own words and wired to its existing skills.

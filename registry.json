@@ -1,6 +1,6 @@
 {
   "name": "crunchless",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "counts": {
     "agents": 3,
     "skills": 22,
@@ -13,7 +13,7 @@
   "plugins": [
     {
       "name": "cl-core",
-      "description": "Free edition of cl-core: cl-builder, cl-scout, calibrated-review, cl-router, project-profile, scope-check, scope-guard, slop-check, /cl-audit, /cl-doctor, /cl-help, /cl-plan, /cl-ship, /cl-start, and /cl-suggest. Builder and Studio add 6 more members."
+      "description": "Free edition of cl-core: cl-builder, cl-scout, calibrated-review, cl-router, project-profile, scope-check, scope-guard, slop-check, /cl-audit, /cl-doctor, /cl-help, /cl-plan, /cl-ship, /cl-start, and /cl-suggest. Builder and Studio add 8 more members."
     },
     {
       "name": "cl-assistant",
@@ -212,7 +212,7 @@
       "type": "command",
       "plugin": "cl-core",
       "name": "cl-plan",
-      "description": "Turn a task into a phased plan with checks per phase and a Not Doing list, then refine it or build it one phase at a time. Use before a change that spans files or sessions.",
+      "description": "Turn a task into a phased plan with checks and a Not Doing list, then build it a phase at a time. Use before a change across files or sessions.",
       "tier": "free",
       "path": "plugins/cl-core/commands/cl-plan.md",
       "tags": [
@@ -251,7 +251,7 @@
       "type": "command",
       "plugin": "cl-core",
       "name": "cl-suggest",
-      "description": "Suggest a change to the kit itself: a missing skill, a wrong step, or a rule it should know. Logs it and, on your yes, files it on GitHub for the next update.",
+      "description": "Suggest a change to the kit: a missing skill, a wrong step, or a rule. Logs it and, on your yes, files it on GitHub.",
       "tier": "free",
       "path": "plugins/cl-core/commands/cl-suggest.md",
       "tags": [

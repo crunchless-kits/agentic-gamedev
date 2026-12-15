@@ -1,5 +1,5 @@
 ---
-description: "Suggest a change to the kit itself: a missing skill, a wrong step, or a rule it should know. Logs it and, on your yes, files it on GitHub for the next update."
+description: "Suggest a change to the kit: a missing skill, a wrong step, or a rule. Logs it and, on your yes, files it on GitHub."
 model: haiku
 effort: low
 argument-hint: [what the kit should do] | list

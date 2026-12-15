@@ -1,5 +1,5 @@
 ---
-description: "Turn a task into a phased plan with checks per phase and a Not Doing list, then refine it or build it one phase at a time. Use before a change that spans files or sessions."
+description: "Turn a task into a phased plan with checks and a Not Doing list, then build it a phase at a time. Use before a change across files or sessions."
 model: sonnet
 effort: medium
 argument-hint: [task, ticket, or file] | --iterate <plan> <feedback> | --next <plan>

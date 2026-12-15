@@ -23,11 +23,25 @@
       "description": "Teach the kit your studio's brand, voice, code style, review habits, and lessons in .cl/house/. Use when output doesn't sound, look, or code like you."
     },
     {
+      "name": "one-shot",
+      "type": "skill",
+      "plugin": "cl-core",
+      "tier": "builder",
+      "description": "Build a locked scope in one unattended run, polish and release included: one yes up front, then no stops, a calls log in place of questions, gates in two browsers at two phone sizes, and one report. Use for one-shot, build it all, or keep going without me."
+    },
+    {
       "name": "cl-learn",
       "type": "command",
       "plugin": "cl-core",
       "tier": "builder",
       "description": "Teach the kit your brand, voice, code style, review habits, and lessons in .cl/house/. Use when output doesn't sound, look, or code like your studio."
+    },
+    {
+      "name": "cl-oneshot",
+      "type": "command",
+      "plugin": "cl-core",
+      "tier": "builder",
+      "description": "Build a whole scope unattended through release: one yes up front, a calls log, and one report. Use for one-shot or build it all."
     },
     {
       "name": "cl-port",
