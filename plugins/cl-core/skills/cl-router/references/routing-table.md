@@ -92,7 +92,7 @@ Engine-specific extras:
 | Balance, loop, difficulty, economy | skills `balance-experiment` (Builder), `core-loop-design`, `difficulty-curve` (Builder), `economy-balance` (Builder) | high |
 | Playtest results | skill `playtest-synthesis` (Builder) | tagging low, synthesis high |
 | Store reviews and community threads into themes, player groups, and their words | skill `review-mining` (Studio) | tagging low, synthesis high |
-| Feedback and juice | skill `game-juice` (Builder) | builder medium |
+| Feedback and juice, including a dash or dodge that feels off | skill `game-juice` (Builder) | builder medium |
 | UI rules by audience age, platform numbers | skill `game-ui-standards` (Builder) | high |
 | Interface design and review | agent `game-ui-ux-designer` (Builder), skill `ui-ux-audit` (Builder) | opus, medium |
 | Art direction, the look, or a game that looks flat or generic | agent `game-art-feel-director` (Builder), then skill `game-juice` (Builder) for feedback | opus, medium |

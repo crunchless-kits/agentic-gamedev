@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.20.3 (2026-12-17)
+
+- New in `game-juice`: `references/dash-feel.md`, a menu for building or tuning a dash. It covers the dash's rules (fixed or speed-based distance, steering, phasing, wall sliding, chaining, and momentum carry), how speed is spread over it, air dash, dash jump, and refills, the layers that keep a fast dash readable, and the defense, limits, input, collision, and testing that a dash needs. Written in the kit's own words from a public game feel post. The router and the platformer blueprint point to it.
+
+## 0.20.2 (2026-12-17)
+
+- `one-shot` pushes to a test link (a tester, team, or preview link the project already uses) once gates pass, without asking, unless the user said otherwise for the run. Store listings, public portals, and links players find on their own still need a yes. Runs kept asking about test links even with a pre-approval in place.
+
+## 0.20.1 (2026-12-15)
+
+- `one-shot` now has a hard rule against asking mid-run, after two of four live runs paused for small "test this" or "should this be that?" questions. The run builds its own recommended pick and logs it as a call, and a would-be "test this" becomes a playtest note; both land in the report. The up-front message asks for pre-approvals (release to the named link, spend to the cap, and anything else the session's rules gate), so a release never stalls at the end. The state file gains Playtest Notes, a Pre-approved line, and a mid-run question count that should read 0.
+
 ## 0.20.0 (2026-12-15)
 
 - New: `/cl-oneshot` and the `one-shot` skill (Builder, in cl-core). They build a whole scope in one unattended run, polish and release included, from four overnight runs: three rounds on a web tycoon prototype and one Godot demo. One message before the run gets a single yes on the scope lock, the earlier notes that still bind, the first-time beats, a look target, and the sound plan. After that the run never stops: it builds inside out (assess, comps, systems, content, first-time flow, UI, feel), gates every release in Chromium and WebKit at 390 by 844 and 360 by 640 with 0 page errors, and logs at most 8 calls for later in plain words. It releases only to the target the scope names, schedules its own resumes at each usage reset, and ends with one report: the live link, the calls, a beat strip, each look beside its target, and a listening page for new sounds. Generated sound nobody has heard ships muted.

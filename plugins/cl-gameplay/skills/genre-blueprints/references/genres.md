@@ -5,7 +5,7 @@ Each entry: expected systems, loop shape, numbers that matter, failure points, k
 ## Platformer
 - Systems: character controller with coyote time and jump buffering, variable jump height, hazards and checkpoints, collectibles, camera follow with look-ahead, level pacing.
 - Loop: move and jump through a space; read a hazard; commit; land; reach a checkpoint.
-- Numbers: coyote time 80 to 150 ms, jump buffer 100 to 200 ms, apex hang, acceleration versus top speed, respawn under three seconds.
+- Numbers: coyote time 80 to 150 ms, jump buffer 100 to 200 ms, apex hang, acceleration versus top speed, respawn under three seconds. For a dash, see `cl-design` `game-juice`, `references/dash-feel.md`.
 - Failure points: floaty jumps (gravity too low), unfair deaths (hazards without telegraphs), camera losing the player, checkpoints too sparse.
 - Run: `core-loop-design`, `mechanic-critique`, `camera-systems`, `level-blockout`, `difficulty-curve`.
 
