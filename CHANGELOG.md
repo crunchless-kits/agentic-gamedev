@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.2 (2026-12-19)
+
+- **Engine skills checked against this month's releases.** Unity 6.7 LTS: the Input System and Cinemachine are core packages, the low-level 2D physics API is `PhysicsCore2D` from 6.5, the Editor log moves to the project's `Logs/Editor.log` from 6.5, and the Unity CLI is at 1.4 (`unity command script eval`, `unity ci init`); eight `cl-unity` files corrected and both `TODO(verify)` markers in `unity-test-hooks` resolved. Godot 4.8: no breaking change touches a kit skill, so the seven deepened Godot skills now target 4.8 and 4.7, and the UI reference names the new focus default. Unreal 5.9: `unreal-setup` lists the Visual Studio, MSVC, Windows SDK, and Xcode versions, and `unreal-build` says to set the Android target level explicitly.
+- **The 16 commands tightened.** Each says what it produces in its first line and ends by naming the next command; skill names carry their plugin; `/cl-producer` has a `sprint` mode; `/cl-market` uses `patch-notes` for release slots; `/cl-doctor` lists the writer and release role bundles; `/cl-suggest` reads the index from the right path; `/cl-ship` writes a release record only with `ship-readiness`.
+
 ## 0.21.1 (2026-12-19)
 
 - **All 30 agents rewritten.** Each agent body now opens with what it hands back, then First Moves (the files it reads before acting), a numbered Operating Loop, a Skills to Load table with verified skill names, Stop and Report When, and the Report format. Engine agents gained Engine Traps checked against each engine's docs; role agents gained Judgment Rules. No frontmatter changed, so models, effort, tools, and descriptions are as they were. Bodies run 50 to 74 lines.

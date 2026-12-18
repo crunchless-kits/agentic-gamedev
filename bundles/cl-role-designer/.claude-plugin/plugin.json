@@ -1,6 +1,6 @@
 {
   "name": "cl-role-designer",
-  "version": "0.21.1",
+  "version": "0.21.2",
   "description": "Game Designer role bundle. One install adds cl-core, cl-assistant, cl-design, and cl-gameplay. Core loops, mechanics, balance, difficulty, economy, design docs, quests, playtest findings, UI standards, and gameplay systems such as enemy AI.",
   "author": {
     "name": "crunchless"

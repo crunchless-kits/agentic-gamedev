@@ -7,7 +7,7 @@ tier: free
 tags: ["production", "design"]
 ---
 
-Plan a change to this game. Request: $ARGUMENTS (when empty, ask one question: what is changing, and what will be true when it's done?)
+Plan a change to this game as a phased plan in `.cl/plans/`, with checks per phase and a Not Doing list. Request: $ARGUMENTS (when empty, ask one question: what is changing, and what will be true when it's done?)
 
 Run profile: router. Fan-out: up to three `cl-scout` agents for facts; this command writes the plan itself. It changes no game files.
 

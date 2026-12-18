@@ -9,12 +9,12 @@
 | Repurposed real word | A real word lifted from its normal context, often with a prefix or suffix for availability | Medium | Dictionary word alone is contested; prefixes like get or play fix it |
 | Altered spelling | Drop or swap letters while the word stays recognizable | Medium | Dated fast; needs spelling out on calls |
 
-Game-development vocabulary is a rich source for repurposed words: loop, tick, frame, crunchless, spawn, respawn, checkpoint, loadout, greybox, blockout, juice, hitstop, coyote time, vertical slice, ship, crew, forge, wright, smith. Nautical and crew vocabulary works for anything about shipping: deckhand, bosun, keel, helm, berth, shipwright. Many of these are already brands; treat them as prompts, not answers.
+Game-development vocabulary is a rich source for repurposed words: loop, tick, frame, crunchless, spawn, respawn, checkpoint, loadout, greybox, blockout, juice, hitstop, coyote time, vertical slice, ship, crew, forge, wright, smith. Nautical and crew vocabulary works for anything about shipping: deckhand, bosun, keel, helm, berth, shipwright. Many of these are already brands, so use them as prompts toward a name of your own.
 
 ## Anti-patterns (kill before scoring)
 
 - Generic category word alone (game, studio, kit, labs, tools) or a stack of them.
-- "X for Y" or "the Z of games"; reads as a pitch, not a name.
+- "X for Y" or "the Z of games"; it reads as a pitch line.
 - Trendy suffixes that signal a clone of a famous product.
 - Four or more syllables, or any name that needs spelling out on a call.
 - Accidental meanings in the audience's languages (check Spanish, French, Portuguese, German, Japanese, Mandarin, Tagalog, Hindi as a minimum when the audience is global).

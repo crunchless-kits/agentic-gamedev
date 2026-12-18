@@ -1,6 +1,6 @@
 {
   "name": "cl-role-artist",
-  "version": "0.21.1",
+  "version": "0.21.2",
   "description": "Artist and Tech Artist role bundle. One install adds cl-core, cl-assistant, and cl-design. Art direction, UI skin and standards, game feel, asset sources and licenses, audio and texture pipelines, localization, and accessibility. Builder and Studio add cl-content to this role.",
   "author": {
     "name": "crunchless"

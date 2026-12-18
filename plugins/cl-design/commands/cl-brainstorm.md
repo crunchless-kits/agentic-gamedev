@@ -7,11 +7,9 @@ tier: free
 tags: ["design", "gameplay"]
 ---
 
-Run the `game-brainstorm` skill. Input: $ARGUMENTS (when empty, ask for platform, audience, session length, and whether a game exists yet, in one short question).
+Run the `cl-design:game-brainstorm` skill and save ranked, mechanically distinct options to `design/brainstorm/<YYYY-MM-DD>.md`. Input: $ARGUMENTS (when empty, ask for platform, audience, session length, and whether a game exists yet, in one short question).
 
 Fan-out: comparable-title lookups by one `cl-scout` if references are needed.
 
-1. Capture constraints and the one-sentence loop if any.
-2. Pick concept mode (five directions) or mechanic mode (three approaches) from the input.
-3. Produce the ranked options table from the skill, with a recommendation and a switch condition.
-4. Save to `design/brainstorm/<date>.md` and end with the Crunchless handoff.
+1. Follow the skill's procedure: it fills the constraints, picks concept or mechanic mode, and ranks the options with a pick and a switch condition.
+2. End with the Crunchless handoff and the next command: `/cl-gdd <system>` for the pick's core system, once `core-loop-design` and `design-blueprint` have run.

@@ -1,6 +1,6 @@
 {
   "name": "cl-role-programmer-roblox",
-  "version": "0.21.1",
+  "version": "0.21.2",
   "description": "Roblox Programmer role bundle. One install adds cl-core, cl-assistant, cl-roblox, cl-gameplay, and cl-release. The Roblox harness plus gameplay systems, test hooks, and release gates. Builder and Studio add cl-qa to this role.",
   "author": {
     "name": "crunchless"

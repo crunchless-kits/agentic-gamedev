@@ -23,7 +23,7 @@ for (const p of market.plugins) {
 }
 rows.sort((a, b) => a.area.localeCompare(b.area));
 const written = [
-  ["Unity","Unity 6.7 LTS (6000.7.1f1) and Unity 6.3 LTS (6000.3.31f1), with the Unity CLI 1.0 and its MCP server; APIs verified against the installed editor per run"],
+  ["Unity","Unity 6.7 LTS (6000.7.1f1) and Unity 6.3 LTS (6000.3.31f1), with the Unity CLI 1.4 and its MCP server; APIs verified against the installed editor per run"],
   ["TypeScript web","Vite and TypeScript with Phaser, PixiJS, Three.js, or Canvas, wrapped with Capacitor for Android and iOS; type definitions are the source of truth"],
   ["Roblox","Roblox Studio and Luau (rolling releases), Rojo and Wally toolchain; APIs verified against the Creator Hub docs per run"],
   ["Unreal","Unreal Engine 5.9 (released 10 Dec 2026) and 5.8.4, C++ and Blueprints"],
