@@ -107,6 +107,9 @@ Engine-specific extras:
 | Writing fits the game as designed | skill `script-fit-check` (Studio) | high |
 | Every reader-facing word | skills `text-audit` (Studio), `cold-read` (Studio) | builder medium, fresh readers isolated |
 | Localization, accessibility, audio, textures | skills `localization-pipeline` (Builder), `accessibility-pass` (Builder), `audio-pipeline` (Builder), `texture-atlas-pipeline` (Builder) | builder medium |
+| Write dialogue, barks, item and ability text | skill `game-writing` (Builder) | copy high, `text-audit` (Studio) before showing |
+| Plan the sound: event list, mix groups, loudness targets, FMOD or Wwise | skill `audio-design` (Builder) | high |
+| Triangle and texture budgets, check a model against them | skill `asset-budgets` (Builder) | builder medium |
 
 ## Marketing (cl-marketing, hub `marketing-hub` (Studio))
 
@@ -120,6 +123,8 @@ Engine-specific extras:
 | Paid creator terms, tracking codes, video review, usage rights, cost per creator | skill `creator-deals` (Studio) | drafts high, results analyst sonnet |
 | Wishlists, festivals, announce, demo, and launch beats | skill `launch-campaign` (Studio) | high |
 | Discord setup, feedback channels, review replies | skill `community-management` (Studio) | medium |
+| Patch notes or what's new text for an update | skill `patch-notes` (Studio) | copy high, `slop-check` before showing |
+| What players are saying this week | skill `player-sentiment-report` (Studio) | medium |
 | Wishlists, follows, CTR, and conversion | skill `marketing-metrics` (Studio), then `metrics-log` (Studio), `insights-review` (Studio) | analyst sonnet |
 | Store pages, capsules, trailers, ad creatives | skills `store-listing` (Studio), `store-capsules` (Studio), `trailer-plan` (Studio), `ua-creatives` (Studio) | copy high, specs low |
 | Icon, screenshot, and store page A/B tests, custom store pages | skill `store-experiments` (Studio) | design high |
@@ -215,6 +220,7 @@ Common knowledge only. This is not legal advice: have a lawyer review before lau
 | Tickets in Jira, Linear, Trello, Monday, and others | skill `ticketing-connectors` (Studio) | low |
 | GDDs, one-pagers, high-concept docs, reports | agent `docs-writer` (Studio), skills `one-pager` (Studio), `high-concept-doc` (Studio), `report-writer` (Studio) | drafting medium |
 | Milestones, risks, release calendar | skills `milestone-plan` (Studio), `risk-register` (Studio), `release-calendar` (Studio) | high |
+| Plan this sprint or week, what blocks what | skill `sprint-plan` (Studio) | high |
 | Pitch, postmortem, onboarding, briefs | skills `publisher-pitch-package` (Studio), `postmortem` (Studio), `team-onboarding-doc` (Studio), `collaborator-brief` (Studio) | high |
 
 ## CI (cl-ci, hub `ci-hub` (Builder))

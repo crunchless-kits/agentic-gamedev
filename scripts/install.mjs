@@ -281,7 +281,7 @@ Usage:
 Options:
   --project, -p   Game project root (default: current directory)
   --plugins       Comma-separated plugin names; short (web) or full (cl-web). Default: all
-  --bundle        Named plugin set from bundles.json (one engine bundle: unity, web, roblox, unreal, godot, cocos; add-ons: web-portals, playables, mobile, live-ops, multiplayer, content, marketing, studio; or everything). Combine with commas: --bundle unity,mobile. Drop cl-assistant by listing plugins explicitly
+  --bundle        Named plugin set from bundles.json (one engine bundle: unity, web, roblox, unreal, godot, cocos; add-ons: web-portals, playables, mobile, live-ops, multiplayer, content, marketing, studio; one role: designer, writer, programmer-<engine>, artist, qa, release, producer, marketer, live-ops; or everything). Combine with commas: --bundle unity,mobile. Drop cl-assistant by listing plugins explicitly
   --local-only    Also add CLAUDE.md and .claude/ to .git/info/exclude so the repo tracks no agent files
   --no-hooks      Skip wiring the guard hook into .claude/settings.json
   --dry-run       Report what would change without writing

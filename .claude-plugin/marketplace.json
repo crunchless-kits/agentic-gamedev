@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Agents, skills, commands, and scripts that give coding agents a full harness for game development: Unity, web and Capacitor, Roblox, Unreal, Godot, and Cocos Creator, plus design, platforms, monetization, analytics, multiplayer, QA, compliance, and production.",
-    "version": "0.20.3"
+    "version": "0.21.0"
   },
   "plugins": [
     {
@@ -67,6 +67,61 @@
       "name": "cl-platforms",
       "source": "./plugins/cl-platforms",
       "description": "Free edition of cl-platforms: itch-io. Builder and Studio add 18 more members."
+    },
+    {
+      "name": "cl-role-designer",
+      "source": "./bundles/cl-role-designer",
+      "description": "Game Designer role bundle. One install adds cl-core, cl-assistant, cl-design, and cl-gameplay. Core loops, mechanics, balance, difficulty, economy, design docs, quests, playtest findings, UI standards, and gameplay systems such as enemy AI."
+    },
+    {
+      "name": "cl-role-writer",
+      "source": "./bundles/cl-role-writer",
+      "description": "Narrative Designer and Writer role bundle. One install adds cl-core, cl-assistant, cl-design, and cl-gameplay. Quests, branching dialogue, barks, item and UI text, script fit, text audits, cold reads, and localization. Builder and Studio add cl-content to this role."
+    },
+    {
+      "name": "cl-role-programmer-unity",
+      "source": "./bundles/cl-role-programmer-unity",
+      "description": "Unity Programmer role bundle. One install adds cl-core, cl-assistant, cl-unity, cl-gameplay, and cl-release. The Unity harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role."
+    },
+    {
+      "name": "cl-role-programmer-web",
+      "source": "./bundles/cl-role-programmer-web",
+      "description": "Web Game Programmer role bundle. One install adds cl-core, cl-assistant, cl-web, cl-gameplay, and cl-release. The TypeScript web harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role."
+    },
+    {
+      "name": "cl-role-programmer-godot",
+      "source": "./bundles/cl-role-programmer-godot",
+      "description": "Godot Programmer role bundle. One install adds cl-core, cl-assistant, cl-godot, cl-gameplay, and cl-release. The Godot 4 harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role."
+    },
+    {
+      "name": "cl-role-programmer-unreal",
+      "source": "./bundles/cl-role-programmer-unreal",
+      "description": "Unreal Programmer role bundle. One install adds cl-core, cl-assistant, cl-unreal, cl-gameplay, and cl-release. The Unreal harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role."
+    },
+    {
+      "name": "cl-role-programmer-roblox",
+      "source": "./bundles/cl-role-programmer-roblox",
+      "description": "Roblox Programmer role bundle. One install adds cl-core, cl-assistant, cl-roblox, cl-gameplay, and cl-release. The Roblox harness plus gameplay systems, test hooks, and release gates. Builder and Studio add cl-qa to this role."
+    },
+    {
+      "name": "cl-role-programmer-cocos",
+      "source": "./bundles/cl-role-programmer-cocos",
+      "description": "Cocos Programmer role bundle. One install adds cl-core, cl-assistant, cl-cocos, cl-gameplay, and cl-release. The Cocos Creator harness plus gameplay systems, test hooks, and release gates. Builder and Studio add cl-qa to this role."
+    },
+    {
+      "name": "cl-role-artist",
+      "source": "./bundles/cl-role-artist",
+      "description": "Artist and Tech Artist role bundle. One install adds cl-core, cl-assistant, and cl-design. Art direction, UI skin and standards, game feel, asset sources and licenses, audio and texture pipelines, localization, and accessibility. Builder and Studio add cl-content to this role."
+    },
+    {
+      "name": "cl-role-qa",
+      "source": "./bundles/cl-role-qa",
+      "description": "QA Tester role bundle. One install adds cl-core, cl-assistant, and cl-release. Test hooks an agent can play through, device matrices, bug reports, adversarial review, performance checks, and the ship decision. Builder and Studio add cl-qa to this role."
+    },
+    {
+      "name": "cl-role-release",
+      "source": "./bundles/cl-role-release",
+      "description": "Build and Release Engineer role bundle. One install adds cl-core, cl-assistant, cl-release, and cl-platforms. CI builds, release tagging, test plans, regression triage, save checks, and store and portal submissions. Builder and Studio add cl-ci and cl-qa to this role."
     }
   ]
 }

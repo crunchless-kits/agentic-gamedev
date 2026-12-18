@@ -88,5 +88,83 @@
     "cl-core",
     "cl-assistant"
   ],
+  "designer": [
+    "cl-core",
+    "cl-assistant",
+    "cl-design",
+    "cl-gameplay"
+  ],
+  "programmer-unity": [
+    "cl-core",
+    "cl-assistant",
+    "cl-unity",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "programmer-web": [
+    "cl-core",
+    "cl-assistant",
+    "cl-web",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "programmer-godot": [
+    "cl-core",
+    "cl-assistant",
+    "cl-godot",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "programmer-unreal": [
+    "cl-core",
+    "cl-assistant",
+    "cl-unreal",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "programmer-roblox": [
+    "cl-core",
+    "cl-assistant",
+    "cl-roblox",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "programmer-cocos": [
+    "cl-core",
+    "cl-assistant",
+    "cl-cocos",
+    "cl-gameplay",
+    "cl-release"
+  ],
+  "artist": [
+    "cl-core",
+    "cl-assistant",
+    "cl-design"
+  ],
+  "qa": [
+    "cl-core",
+    "cl-assistant",
+    "cl-release"
+  ],
+  "producer": [
+    "cl-core",
+    "cl-assistant"
+  ],
+  "marketer": [
+    "cl-core",
+    "cl-assistant"
+  ],
+  "writer": [
+    "cl-core",
+    "cl-assistant",
+    "cl-design",
+    "cl-gameplay"
+  ],
+  "release": [
+    "cl-core",
+    "cl-assistant",
+    "cl-release",
+    "cl-platforms"
+  ],
   "everything": null
 }

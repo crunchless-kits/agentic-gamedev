@@ -235,6 +235,7 @@ function rosterTable(members, marketplace) {
 const HUB_START = "<!-- hub:start -->";
 const HUB_END = "<!-- hub:end -->";
 const HUB_DESCRIPTION = 300;
+const HUB_WHEN = 180;
 const RANK = { free: 0, builder: 1, studio: 2 };
 // Listed skills that are neither free nor a hub: a plain request must reach them with no hub hop. Each one needs a
 // reason under "Listed Entry Points" in docs/model-routing.md. Keep this very small.
@@ -247,6 +248,9 @@ function assignHubs(members) {
     else hubs.set(m.plugin, m);
     if (m.invocable === false) problems.push(`${m.path}: a hub must stay model-invocable`);
     if ((m.description ?? "").length > HUB_DESCRIPTION) problems.push(`${m.path}: hub description is ${m.description.length} chars (max ${HUB_DESCRIPTION})`);
+    // when_to_use carries example requests in the user's words. It lists with the description, so it is capped too.
+    const when = skillFrontmatter.get(m.path)?.when_to_use ?? "";
+    if (when.length > HUB_WHEN) problems.push(`${m.path}: hub when_to_use is ${when.length} chars (max ${HUB_WHEN})`);
   }
   for (const m of members.filter((x) => x.type === "skill" && x.role !== "hub")) {
     if (m.invocable === false) {

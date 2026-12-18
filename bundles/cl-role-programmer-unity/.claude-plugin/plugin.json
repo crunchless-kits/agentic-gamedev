@@ -1,0 +1,19 @@
+{
+  "name": "cl-role-programmer-unity",
+  "version": "0.21.0",
+  "description": "Unity Programmer role bundle. One install adds cl-core, cl-assistant, cl-unity, cl-gameplay, and cl-release. The Unity harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role.",
+  "author": {
+    "name": "crunchless"
+  },
+  "keywords": [
+    "role-bundle",
+    "programmer-unity"
+  ],
+  "dependencies": [
+    "cl-core",
+    "cl-assistant",
+    "cl-unity",
+    "cl-gameplay",
+    "cl-release"
+  ]
+}

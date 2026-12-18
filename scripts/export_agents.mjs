@@ -191,7 +191,8 @@ else if (existsSync(OUT)) console.log(`Writing into existing ${OUT}: files are o
 const write = (rel, content) => { const p = join(OUT, rel); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, content); return rel; };
 
 function skillFrontmatter({ name, fm, plugin }, extra = {}) {
-  const lines = ["---", `name: ${name}`, `description: ${q(fm.description ?? "")}`];
+  // when_to_use is a Claude Code field; other agents read only the description, so the example requests join it.
+  const lines = ["---", `name: ${name}`, `description: ${q([fm.description, fm.when_to_use].filter(Boolean).join(" "))}`];
   if (fm.license) lines.push(`license: ${q(fm.license)}`);
   if (TARGET === "cursor" && fm.paths) lines.push(`paths: ${JSON.stringify(list(fm.paths))}`);
   for (const [k, v] of Object.entries(extra)) lines.push(`${k}: ${v}`);

@@ -22,6 +22,26 @@ Builder ($10) and Studio ($100), each a one-time sponsorship, add the skills tha
 
 Claude Code puts the plugin name in front of each command, so the audit is `/cl-core:cl-audit`. If anything looks off, run `/cl-core:cl-doctor`.
 
+## Install by Role
+
+On a team, each person installs one role bundle in place of steps 2 and 3. The bundle is a single plugin that pulls in the role's plugins, the core included, so your agent lists only the skills your job uses. Install it with `/plugin install <bundle>@crunchless`, such as `/plugin install cl-role-designer@crunchless`. A solo developer can skip this and install the engine plugin as above.
+
+| Role | Bundle | What it covers |
+| --- | --- | --- |
+| Game Designer | `cl-role-designer` | Core loops, mechanics, balance, difficulty, economy, design docs, quests, playtest findings, UI standards, and gameplay systems such as enemy AI. |
+| Narrative Designer and Writer | `cl-role-writer` | Quests, branching dialogue, barks, item and UI text, script fit, text audits, cold reads, and localization. |
+| Unity Programmer | `cl-role-programmer-unity` | The Unity harness plus gameplay systems, test hooks, CI builds, and release gates. |
+| Web Game Programmer | `cl-role-programmer-web` | The TypeScript web harness plus gameplay systems, test hooks, CI builds, and release gates. |
+| Godot Programmer | `cl-role-programmer-godot` | The Godot 4 harness plus gameplay systems, test hooks, CI builds, and release gates. |
+| Unreal Programmer | `cl-role-programmer-unreal` | The Unreal harness plus gameplay systems, test hooks, CI builds, and release gates. |
+| Roblox Programmer | `cl-role-programmer-roblox` | The Roblox harness plus gameplay systems, test hooks, and release gates. |
+| Cocos Programmer | `cl-role-programmer-cocos` | The Cocos Creator harness plus gameplay systems, test hooks, and release gates. |
+| Artist and Tech Artist | `cl-role-artist` | Art direction, UI skin and standards, game feel, asset sources and licenses, audio and texture pipelines, localization, and accessibility. |
+| QA Tester | `cl-role-qa` | Test hooks an agent can play through, device matrices, bug reports, adversarial review, performance checks, and the ship decision. |
+| Build and Release Engineer | `cl-role-release` | CI builds, release tagging, test plans, regression triage, save checks, and store and portal submissions. |
+
+If you install every plugin, your agent's skill list can run past its default size and drop some descriptions. To keep them all, add `"skillListingBudgetFraction": 0.02` to your Claude Code `settings.json`, which doubles the room for that list.
+
 ## Install Into One Game's Repository
 
 This copies the kit into the game's `.claude/` folder instead of installing plugins, so anyone who opens Claude Code in that repository gets it, and the shorter `/cl-audit` works. A bundle is the set of plugins for one engine, the core included. Run it from any folder. Files you have edited are reported and left alone, and your CLAUDE.md is backed up before the kit adds its block. You need Git and Node.js 22 or newer.
@@ -44,7 +64,7 @@ Swap `codex` for `copilot`, `cursor`, or `antigravity`. In both install commands
 
 ## Start Here: Eight Commands
 
-The kit has 350 skills, agents, and commands, and most days need these eight commands you type. All come with `cl-core` except the brainstorm, which comes with `cl-design`. Each one ends by naming the next command to run. In Codex, type `$cl-audit` for `/cl-core:cl-audit`, and the same for the others.
+The kit has 356 skills, agents, and commands, and most days need these eight commands you type. All come with `cl-core` except the brainstorm, which comes with `cl-design`. Each one ends by naming the next command to run. In Codex, type `$cl-audit` for `/cl-core:cl-audit`, and the same for the others.
 
 | When | Command | What it does |
 | --- | --- | --- |

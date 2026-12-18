@@ -92,8 +92,8 @@ if (asJson) {
   console.log(JSON.stringify({ contextTokens: CONTEXT_TOKENS, budgetTokens: BUDGET_TOKENS, budgetChars: BUDGET_CHARS, estimate: true, rows }, null, 2));
 } else {
   console.log(`Listing budget: 1% of ${CONTEXT_TOKENS.toLocaleString("en-US")} tokens = ${BUDGET_TOKENS} tokens (about ${BUDGET_CHARS} characters). Estimate: characters / ${CHARS_PER_TOKEN}.`);
-  console.log("bundle".padEnd(14), "members".padStart(7), "hidden".padStart(6), "listed".padStart(6), "hubs".padStart(4), "desc chars".padStart(10), "avg".padStart(5), "est tokens".padStart(10), " fits");
-  const line = (r) => console.log(r.bundle.padEnd(14), String(r.members).padStart(7), String(r.nameOnly).padStart(6), String(r.listed).padStart(6), String(r.hubs).padStart(4), String(r.descriptionChars).padStart(10), String(r.avgChars).padStart(5), String(r.estTokens).padStart(10), r.fits ? ` yes (${Math.round((r.estTokens / BUDGET_TOKENS) * 100)}%)` : ` no (${(r.estTokens / BUDGET_TOKENS).toFixed(1)}x)`);
+  console.log("bundle".padEnd(18), "members".padStart(7), "hidden".padStart(6), "listed".padStart(6), "hubs".padStart(4), "desc chars".padStart(10), "avg".padStart(5), "est tokens".padStart(10), " fits");
+  const line = (r) => console.log(r.bundle.padEnd(18), String(r.members).padStart(7), String(r.nameOnly).padStart(6), String(r.listed).padStart(6), String(r.hubs).padStart(4), String(r.descriptionChars).padStart(10), String(r.avgChars).padStart(5), String(r.estTokens).padStart(10), r.fits ? ` yes (${Math.round((r.estTokens / BUDGET_TOKENS) * 100)}%)` : ` no (${(r.estTokens / BUDGET_TOKENS).toFixed(1)}x)`);
   rows.filter((r) => r.gated).forEach(line);
   const all = rows.filter((r) => !r.gated);
   if (all.length) { console.log("Reported separately, not gated (every plugin at once):"); all.forEach(line); }

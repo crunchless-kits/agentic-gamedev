@@ -62,7 +62,7 @@
       "type": "agent",
       "plugin": "cl-web",
       "tier": "builder",
-      "description": "Web game diagnostics for unknown causes in TypeScript browser games and their Capacitor and Electron wraps: crashes, black screens, portal-only failures, stalls, memory growth, build failures, and regressions. Read-heavy; locates one cause with evidence before any fix."
+      "description": "Web game diagnostics for unknown causes in TypeScript browser games and their Capacitor and Electron wraps: crashes, black screens, portal-only failures, stalls, memory growth, and build failures. Returns one located cause before any fix. Use when a web game breaks and the cause isn't known yet."
     },
     {
       "name": "web-game-developer",
@@ -237,7 +237,7 @@
       "type": "agent",
       "plugin": "cl-unity",
       "tier": "builder",
-      "description": "Unity diagnostics for unknown causes: exceptions, crashes, broken references, stalls, memory growth, build failures, regressions. Coordinates isolation, tracing, profiling, and package checks into one located cause with evidence before any fix."
+      "description": "Unity diagnostics for unknown causes: exceptions, crashes, broken references, stalls, memory growth, build failures, and regressions. Returns one located cause with evidence before any fix. Use when a Unity game breaks and the cause isn't known yet."
     },
     {
       "name": "unity-game-developer",
@@ -412,7 +412,7 @@
       "type": "agent",
       "plugin": "cl-godot",
       "tier": "builder",
-      "description": "Godot diagnostics for unknown causes: script errors, crashes, broken scene or resource references, stalls, memory growth, export failures, regressions. Coordinates isolation, tracing, profiling, and addon checks into one located cause with evidence before any fix."
+      "description": "Godot diagnostics for unknown causes: script errors, crashes, broken scene or resource references, stalls, memory growth, export failures, and regressions. Returns one located cause with evidence before any fix. Use when a Godot game breaks and the cause isn't known yet."
     },
     {
       "name": "godot-game-developer",
@@ -933,11 +933,25 @@
       "description": "Accessibility pass against Xbox and Game Accessibility Guidelines, then ship the top fixes. Use before launch or when players cannot play."
     },
     {
+      "name": "asset-budgets",
+      "type": "skill",
+      "plugin": "cl-content",
+      "tier": "builder",
+      "description": "Sets per-platform asset budgets (triangles, textures, materials, bones, draw calls, memory) from device measurements and checks models on import with a bundled .glb inspector. Use when art goes over budget or a platform is added."
+    },
+    {
       "name": "asset-sources",
       "type": "skill",
       "plugin": "cl-content",
       "tier": "builder",
       "description": "Find art, audio, and fonts from CC0 and CC-BY libraries with licenses checked at the source. Use when a game needs assets, placeholders, or credits."
+    },
+    {
+      "name": "audio-design",
+      "type": "skill",
+      "plugin": "cl-content",
+      "tier": "builder",
+      "description": "Plans a game's sound before the pipeline: event list, variation rules, mix groups and priorities, music state changes, per-platform loudness, and engine audio or middleware. Use when audio is being planned or feels thin."
     },
     {
       "name": "audio-pipeline",
@@ -966,6 +980,13 @@
       "plugin": "cl-content",
       "tier": "builder",
       "description": "Game content: clean-license asset sources, CC0 library, gen AI asset services, audio and texture pipelines, localization, accessibility, script fit, text audits, and cold reads. Use when sourcing assets, localizing, or checking every word a player reads."
+    },
+    {
+      "name": "game-writing",
+      "type": "skill",
+      "plugin": "cl-content",
+      "tier": "builder",
+      "description": "Writes the game's lines into a keyed, localization-ready text file: voice sheets, dialogue, barks with variation and cooldowns, item and ability text, and UI flavor. Use when a game needs its words written or rewritten."
     },
     {
       "name": "genai-asset-services",
@@ -1136,6 +1157,13 @@
       "description": "Create and keep a risk register ranked by likelihood times impact, with owners and triggers. Use at project start, milestone reviews, or before a pitch."
     },
     {
+      "name": "sprint-plan",
+      "type": "skill",
+      "plugin": "cl-studio",
+      "tier": "studio",
+      "description": "Plan one sprint or work week: candidate work from the tracker, range estimates, a dependency map, a sprint goal, a cut line, and a daily blocker sweep. Use when starting a sprint or week, or when work keeps stalling on blockers."
+    },
+    {
       "name": "studio-hub",
       "type": "skill",
       "plugin": "cl-studio",
@@ -1175,7 +1203,7 @@
       "type": "agent",
       "plugin": "cl-roblox",
       "tier": "builder",
-      "description": "Roblox diagnostics for unknown causes: script errors, silent failures, works-in-Studio-fails-live bugs, data loss or duplication, purchase complaints, lag, and regressions. Read-heavy; locates one cause with evidence through files, Studio MCP read tools, and output logs before any fix."
+      "description": "Roblox diagnostics for unknown causes: script errors, silent failures, works-in-Studio-fails-live bugs, data loss or duplication, purchase complaints, lag, and regressions. Returns one located cause with evidence before any fix. Use when a Roblox experience breaks and the cause isn't known yet."
     },
     {
       "name": "roblox-game-developer",
@@ -1315,7 +1343,7 @@
       "type": "agent",
       "plugin": "cl-unreal",
       "tier": "builder",
-      "description": "Unreal Engine diagnostics for unknown causes: crashes, ensures, compile and link errors, cook and package failures, Blueprint breakage, broken references, hitches, and memory growth. Reads logs, crash folders, and traces, and returns one located cause with evidence before any fix. Read-heavy."
+      "description": "Unreal diagnostics for unknown causes: crashes, ensures, compile and link errors, cook and package failures, Blueprint breakage, broken references, hitches, and memory growth. Returns one located cause with evidence before any fix. Use when an Unreal game breaks and the cause isn't known yet."
     },
     {
       "name": "unreal-game-developer",
@@ -1441,7 +1469,7 @@
       "type": "agent",
       "plugin": "cl-cocos",
       "tier": "builder",
-      "description": "Cocos Creator diagnostics for unknown causes: script errors, black screens, crashes, missing asset UUIDs, bundle errors, build-only or host-only bugs, stalls, and memory growth. Read-heavy; returns one located cause with evidence before any fix."
+      "description": "Cocos Creator diagnostics for unknown causes: script errors, black screens, crashes, missing asset UUIDs, bundle errors, build-only or host-only bugs, stalls, and memory growth. Returns one located cause with evidence before any fix. Use when a Cocos game breaks and the cause isn't known yet."
     },
     {
       "name": "cocos-game-developer",
@@ -1931,7 +1959,7 @@
       "type": "agent",
       "plugin": "cl-multiplayer",
       "tier": "builder",
-      "description": "Multiplayer engineer for every engine: picks the netcode stack, writes the authority table, and designs protocol, reconnects, and relays, then hands builds to cl-builder and tests to mp-testing. Default for small web and Unity games: WebRTC P2P with a Cloudflare relay fallback."
+      "description": "Multiplayer engineer for every engine: picks the netcode stack, writes the authority table, and designs protocol, reconnects, and relays, then hands builds to cl-builder and tests to mp-testing. Use when adding online play, or when sync, cheating, or reconnects go wrong."
     },
     {
       "name": "mp-authority",
@@ -2135,6 +2163,20 @@
       "plugin": "cl-marketing",
       "tier": "studio",
       "description": "Track wishlists, follows, CTR, and conversion per post and beat via UTM links, never estimated. Use weekly while marketing and after each beat."
+    },
+    {
+      "name": "patch-notes",
+      "type": "skill",
+      "plugin": "cl-marketing",
+      "tier": "studio",
+      "description": "Draft player-facing patch notes and update announcements from the real changes, in the game's voice, with a full version and short store and Discord versions. Drafts only. Use before shipping an update or hotfix."
+    },
+    {
+      "name": "player-sentiment-report",
+      "type": "skill",
+      "plugin": "cl-marketing",
+      "tier": "studio",
+      "description": "Write a weekly one-page report of what players say: counted themes, top quotes in their words, change since last week, and where each theme goes. Use for a weekly community check-in or after an update lands."
     },
     {
       "name": "post-ideas",

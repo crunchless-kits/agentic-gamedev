@@ -20,7 +20,16 @@ const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath
 // Description load. Claude Code lists skill and command descriptions in a budget of about 1% of the context window;
 // past it, descriptions of the least-used skills are cut. 1% of a 200K-token window is about 2,000 tokens, roughly
 // 8,000 characters. That figure is an estimate (4 characters per token), not a published limit.
-const BUDGET_CHARS = 8000;
+// The skillListingBudgetFraction setting changes the 1% (https://code.claude.com/docs/en/skills). Read it from the
+// project and user settings so the check matches what Claude Code will do.
+function listingFraction() {
+  for (const f of [join(root, ".claude", "settings.local.json"), join(root, ".claude", "settings.json"), join(homedir(), ".claude", "settings.json")]) {
+    try { const v = JSON.parse(readFileSync(f, "utf8")).skillListingBudgetFraction; if (typeof v === "number" && v > 0) return v; } catch { /* missing or unreadable */ }
+  }
+  return 0.01;
+}
+const BUDGET_FRACTION = listingFraction();
+const BUDGET_CHARS = Math.round(200000 * BUDGET_FRACTION * 4);
 const listed = { members: 0, characters: 0 }, agentLoad = { members: 0, characters: 0 };
 function countDir(base, source) {
   for (const kind of ["agents", "skills", "commands"]) {
@@ -34,7 +43,8 @@ function countDir(base, source) {
       if (!m) continue;
       if (/^disable-model-invocation:\s*true/m.test(fm)) continue; // never listed for the model
       const into = kind === "agents" ? agentLoad : listed;
-      into.members++; into.characters += m[1].replace(/^["']|["']$/g, "").length;
+      const when = kind === "agents" ? null : fm.match(/^when_to_use:\s*(.+)$/m); // listed with the description
+      into.members++; into.characters += m[1].replace(/^["']|["']$/g, "").length + (when ? when[1].replace(/^["']|["']$/g, "").length : 0);
     }
   }
   sources.push(source);
@@ -63,10 +73,11 @@ const report = {
     skillsAndCommands: listed,
     agents: agentLoad,
     budgetCharacters: BUDGET_CHARS,
-    budgetIsEstimate: "about 1% of a 200K-token context window at about 4 characters per token; larger windows get more",
+    budgetFraction: BUDGET_FRACTION,
+    budgetIsEstimate: "the listing fraction (1% unless skillListingBudgetFraction is set) of a 200K-token context window at about 4 characters per token; larger windows get more",
     overBudget: listed.characters > BUDGET_CHARS,
     note: listed.characters > BUDGET_CHARS
-      ? `WARNING: ${listed.characters} description characters against an estimated budget of ${BUDGET_CHARS}. Claude Code will cut the descriptions of the skills you use least. Install fewer plugins (one engine bundle, then add-ons only as needed).`
+      ? `WARNING: ${listed.characters} description characters against an estimated budget of ${BUDGET_CHARS}. Claude Code will cut the descriptions of the skills you use least. Two fixes: install one role bundle or one engine bundle in place of every plugin, or set "skillListingBudgetFraction": ${(Math.ceil((listed.characters / 800000) * 100) / 100 + 0.01).toFixed(2)} in your Claude Code settings.json to give the list more room.`
       : "within the estimated budget",
     counted: sources,
   },
