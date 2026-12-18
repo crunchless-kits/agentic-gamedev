@@ -1,6 +1,6 @@
 {
   "name": "cl-role-release",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Build and Release Engineer role bundle. One install adds cl-core, cl-assistant, cl-release, and cl-platforms. CI builds, release tagging, test plans, regression triage, save checks, and store and portal submissions. Builder and Studio add cl-ci and cl-qa to this role.",
   "author": {
     "name": "crunchless"

@@ -1,6 +1,6 @@
 {
   "name": "cl-role-programmer-web",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Web Game Programmer role bundle. One install adds cl-core, cl-assistant, cl-web, cl-gameplay, and cl-release. The TypeScript web harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role.",
   "author": {
     "name": "crunchless"

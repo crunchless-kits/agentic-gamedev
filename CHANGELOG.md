@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.1 (2026-12-19)
+
+- **All 30 agents rewritten.** Each agent body now opens with what it hands back, then First Moves (the files it reads before acting), a numbered Operating Loop, a Skills to Load table with verified skill names, Stop and Report When, and the Report format. Engine agents gained Engine Traps checked against each engine's docs; role agents gained Judgment Rules. No frontmatter changed, so models, effort, tools, and descriptions are as they were. Bodies run 50 to 74 lines.
+- **25 more skills deepened**, each with checkable steps, a table for the judgment it makes, common failures, and a verify step: the four CI pipelines (example workflows pinned to `actions/checkout@v7`, `actions/cache@v6`, `actions/upload-artifact@v7`, and `game-ci/unity-builder@v6`, with least-privilege permissions and concurrency), `qa-test-plan`, `regression-triage`, `save-system-check`, `ship-check-lite`, `milestone-plan`, `postmortem`, `release-calendar`, `team-onboarding-doc`, `publisher-pitch-package`, `store-listing`, `structured-data`, `web-presence-audit`, `design-blueprint`, `design-audit`, `game-brainstorm`, `competitor-snapshot`, `game-naming`, `ui-ux-audit`, `genre-blueprints` (adds survivors-like, metroidvania, and farming and life sim), `texture-atlas-pipeline`, and `cc0-asset-library`.
+- **Version facts.** Unreal Engine 5.9 (10 Dec 2026) and Unity 6.7 LTS (6000.7.1f1) are current; 6.3 LTS is at 6000.3.31f1. `structured-data` now says Google's FAQ results ended on 7 May 2026 and that WebSite markup belongs on the home page only.
+- `asset_catalog.py add` takes `--author`, and `credits` names the creator, which CC-BY needs.
+
 ## 0.21.0 (2026-12-19)
 
 - **Install by role.** Each edition's marketplace now carries role bundles: `cl-role-designer`, `cl-role-writer`, `cl-role-programmer-<engine>` for the six engines, `cl-role-artist`, `cl-role-qa`, `cl-role-release`, `cl-role-producer`, `cl-role-marketer`, and `cl-role-live-ops`. A role bundle is a plugin with no members of its own: installing it installs the plugins that role uses, through plugin dependencies. Roles come from `roles.json` and `bundles.json`, and the exporter keeps only the roles an edition can fill. Measured with `node scripts/token_budget.mjs`: every role bundle lists 905 to 1,318 tokens of the 2,000 that Claude Code gives skill descriptions by default, against 3,343 for every plugin at once.

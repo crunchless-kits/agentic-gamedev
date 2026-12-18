@@ -1,6 +1,6 @@
 {
   "name": "cl-role-programmer-unreal",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Unreal Programmer role bundle. One install adds cl-core, cl-assistant, cl-unreal, cl-gameplay, and cl-release. The Unreal harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role.",
   "author": {
     "name": "crunchless"

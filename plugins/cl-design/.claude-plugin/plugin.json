@@ -1,6 +1,6 @@
 {
   "name": "cl-design",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Free edition of cl-design: competitor-snapshot, core-loop-design, game-brainstorm, game-naming, mechanic-critique, and /cl-brainstorm. Builder and Studio add 21 more members.",
   "author": {
     "name": "crunchless"

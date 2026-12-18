@@ -1,6 +1,6 @@
 {
   "name": "cl-role-programmer-godot",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Godot Programmer role bundle. One install adds cl-core, cl-assistant, cl-godot, cl-gameplay, and cl-release. The Godot 4 harness plus gameplay systems, test hooks, CI builds, and release gates. Builder and Studio add cl-qa and cl-ci to this role.",
   "author": {
     "name": "crunchless"

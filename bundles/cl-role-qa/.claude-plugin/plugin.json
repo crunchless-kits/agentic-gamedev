@@ -1,6 +1,6 @@
 {
   "name": "cl-role-qa",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "QA Tester role bundle. One install adds cl-core, cl-assistant, and cl-release. Test hooks an agent can play through, device matrices, bug reports, adversarial review, performance checks, and the ship decision. Builder and Studio add cl-qa to this role.",
   "author": {
     "name": "crunchless"

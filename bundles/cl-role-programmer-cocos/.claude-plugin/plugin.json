@@ -1,6 +1,6 @@
 {
   "name": "cl-role-programmer-cocos",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Cocos Programmer role bundle. One install adds cl-core, cl-assistant, cl-cocos, cl-gameplay, and cl-release. The Cocos Creator harness plus gameplay systems, test hooks, and release gates. Builder and Studio add cl-qa to this role.",
   "author": {
     "name": "crunchless"

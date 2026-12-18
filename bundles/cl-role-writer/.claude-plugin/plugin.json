@@ -1,6 +1,6 @@
 {
   "name": "cl-role-writer",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Narrative Designer and Writer role bundle. One install adds cl-core, cl-assistant, cl-design, and cl-gameplay. Quests, branching dialogue, barks, item and UI text, script fit, text audits, cold reads, and localization. Builder and Studio add cl-content to this role.",
   "author": {
     "name": "crunchless"
